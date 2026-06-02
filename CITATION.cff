@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: Low-Reynolds-Number Airfoil Study for Small UAVs
+message: If you use this repository, cite the tagged release used for your figures.
+authors:
+  - family-names: Hu
+    given-names: Han
+version: 0.1.0
+date-released: 2026-06-01
+license: MIT

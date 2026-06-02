@@ -1,0 +1,56 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage{hyperref}
+
+\title{Tradeoffs in Low-Reynolds-Number Airfoil Performance for Small UAV Operating Regimes}
+\author{Kyle Lin \and Han Hu}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Small unmanned aerial vehicles often operate at Reynolds numbers where airfoil performance is sensitive to laminar separation, transition, and stall behavior. This study develops a reproducible computational workflow for comparing common low-Reynolds-number airfoils across operating regimes relevant to small UAVs. Automated two-dimensional airfoil sweeps are used to quantify lift, drag, stall indicators, and lift-to-drag efficiency. Benchmark comparisons are used to assess the reliability and limitations of the workflow. The resulting repository links geometry inputs, solver settings, processed results, and manuscript figures to support transparent aerospace research training.
+\end{abstract}
+
+\section{Introduction}
+
+Small UAV aerodynamic design requires airfoils that perform reliably at low Reynolds numbers. In this regime, modest changes in airfoil geometry can affect lift generation, profile drag, transition behavior, and stall margin. Existing databases and solvers provide useful starting points, but students and researchers still need reproducible workflows that connect airfoil coordinates, solver settings, validation checks, and engineering interpretation.
+
+This work compares common low-Reynolds-number airfoils using a transparent Python and XFOIL-based workflow. The study focuses on lift, drag, stall behavior, and lift-to-drag efficiency across Reynolds numbers representative of small UAV operation.
+
+\section{Methods}
+
+\subsection{Airfoil Geometry}
+
+Airfoil coordinate files are normalized by chord and checked for consistent leading-edge and trailing-edge conventions. Geometry metrics such as maximum thickness ratio and camber-related features will be extracted for later comparison.
+
+\subsection{Aerodynamic Modeling}
+
+The baseline workflow uses XFOIL for two-dimensional viscous airfoil analysis. Each airfoil is swept over prescribed Reynolds numbers and angles of attack. Solver convergence status and missing polar points are tracked because low-Reynolds-number predictions near stall can be sensitive to transition assumptions and numerical convergence.
+
+\subsection{Performance Metrics}
+
+The primary metrics are maximum lift coefficient, angle of attack at maximum lift, minimum drag coefficient, maximum lift-to-drag ratio, and drag at selected lift coefficients. These metrics are interpreted as engineering tradeoffs rather than as a single universal ranking.
+
+\section{Results and Discussion}
+
+This section will be organized around figure-led comparisons. Planned figures include airfoil geometry overlays, lift curves, drag polars, efficiency curves, and Reynolds-number trends.
+
+\section{Validation and Limitations}
+
+Benchmark data from published airfoil polar measurements or accepted solver comparisons will be used to assess the workflow. Particular attention will be given to low-Reynolds-number separation behavior and stall prediction uncertainty.
+
+\section{Conclusions}
+
+The conclusion will summarize which airfoil families provide favorable tradeoffs for small UAV operating regimes and what limitations remain for future CFD or experimental validation.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}
