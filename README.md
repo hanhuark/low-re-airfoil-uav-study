@@ -63,6 +63,11 @@ Generate baseline geometry plots:
 ```powershell
 python scripts/plot_airfoil_geometry.py
 ```
+"bash-3.2$ cd low-re-airfoil-uav-study
+bash-3.2$ source .venv/bin/activate
+(.venv) bash-3.2$ python scripts/plot_airfoil_geometry.py
+(.venv) bash-3.2$ open figures/airfoil_geometry.png
+(.venv) bash-3.2$"
 
 ## XFOIL Setup
 
