@@ -77,6 +77,9 @@ The current package includes an XFOIL interface skeleton. Early milestones shoul
 
 ## Suggested Mentorship Plan
 
+For the current student project timeline, see [docs/summer-2026-plan.md](docs/summer-2026-plan.md).
+For GitHub-based questions and pull requests during remote collaboration, see [docs/github-communication-guide.md](docs/github-communication-guide.md).
+
 1. Learn airfoil notation, Reynolds number, lift and drag coefficients, and stall behavior.
 2. Use Python to load, normalize, and plot airfoil coordinate files.
 3. Run one XFOIL baseline case and compare the polar to expected trends.
