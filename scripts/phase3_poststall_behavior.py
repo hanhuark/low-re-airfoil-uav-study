@@ -42,7 +42,7 @@ ax2 = ax1.twinx()
 ax2.plot(alpha, CD, 'r-s', markersize=3, label="CD")
 ax2.set_ylabel("CD", color='r')
 
-plt.title("NACA 2412 - CL and CD vs Alpha (Re = 100,000)")
+plt.title("airfoilhere - CL and CD vs Alpha (Re = 100,000)")
 fig.tight_layout()
 plt.savefig("/Users/kyle/Desktop/AeroEngineering_Material/Phase 3/filenameofsavedfile.png")
 plt.show()
