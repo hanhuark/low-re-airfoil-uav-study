@@ -1,20 +1,51 @@
-path = "put path here"
+from __future__ import annotations
 
-rows = []
-started = False
-with open(path) as f:
-    for line in f:
-        if line.strip().startswith("---"):
-            started = True
-        elif started:
-            try:
-                alpha, cl, cd = map(float, line.split()[:3])
-                rows.append((alpha, cl, cd))
-            except ValueError:
-                pass
+import argparse
+from pathlib import Path
 
-best_cl = max(rows, key=lambda r: r[1])
-print(f"Max CL:      {best_cl[1]:.4f}")
-print(f"Stall angle: {best_cl[0]} deg")
-print(f"Min CD:      {min(r[2] for r in rows):.5f}")
-print(f"Max CL/CD:   {max(r[1] / r[2] for r in rows):.1f}")
+import pandas as pd
+
+from airfoil_study.metrics import summarize_polar
+from airfoil_study.xfoil import parse_xfoil_polar
+
+
+def airfoil_name_from_path(path: Path) -> str:
+    name = path.stem
+    for suffix in ("_Re100k_sweep", "_sweep", "_polar"):
+        if name.endswith(suffix):
+            return name[: -len(suffix)]
+    return name
+
+
+def build_metric_table(polar_paths: list[Path]) -> pd.DataFrame:
+    rows: list[dict[str, float | str]] = []
+    for polar_path in polar_paths:
+        polar = parse_xfoil_polar(polar_path)
+        summary = summarize_polar(polar)
+        rows.append({"airfoil": airfoil_name_from_path(polar_path), **summary})
+
+    return pd.DataFrame(rows).sort_values("airfoil").reset_index(drop=True)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        description="Compute Phase 3 airfoil metrics from XFOIL polar files."
+    )
+    parser.add_argument("polar_files", nargs="+", type=Path, help="XFOIL polar text files.")
+    parser.add_argument(
+        "--output",
+        type=Path,
+        help="Optional CSV output path for the metric table.",
+    )
+    args = parser.parse_args()
+
+    table = build_metric_table(args.polar_files)
+    print(table.to_string(index=False, float_format=lambda value: f"{value:.5g}"))
+
+    if args.output:
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        table.to_csv(args.output, index=False)
+
+
+if __name__ == "__main__":
+    main()

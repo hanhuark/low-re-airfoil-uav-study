@@ -1,48 +1,60 @@
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 
-# open the xfoil polar file
-filename = "/Users/kyle/Desktop/AeroEngineering_Material/Phase 3/filenamehere"
-f = open(filename, "r")
-lines = f.readlines()
-f.close()
+from airfoil_study.xfoil import parse_xfoil_polar
 
-alpha = []
-CL = []
-CD = []
 
-# find where the actual numbers start (skip the header stuff)
-start = 0
-for i in range(len(lines)):
-    if "alpha" in lines[i]:
-        start = i + 3  # header line + dashes + blank line usually
-        break
+def default_output_path(polar_path: Path) -> Path:
+    return Path("figures") / f"{polar_path.stem}_cl_cd_vs_alpha.png"
 
-for line in lines[start:]:
-    line = line.strip()
-    if line == "":
-        continue
-    vals = line.split()
-    if len(vals) < 3:
-        continue
-    a = float(vals[0])
-    cl = float(vals[1])
-    cd = float(vals[2])
-    alpha.append(a)
-    CL.append(cl)
-    CD.append(cd)
 
-# now plot CL and CD vs alpha on same graph with two y axes
-fig, ax1 = plt.subplots()
+def plot_cl_cd_vs_alpha(polar_path: Path, output_path: Path, title: str | None = None) -> None:
+    polar = parse_xfoil_polar(polar_path)
+    if polar.empty:
+        raise ValueError(f"No polar rows could be parsed from {polar_path}.")
 
-ax1.plot(alpha, CL, 'b-o', markersize=3, label="CL")
-ax1.set_xlabel("Alpha (deg)")
-ax1.set_ylabel("CL", color='b')
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    title = title or f"{polar_path.stem}: CL and CD vs alpha"
 
-ax2 = ax1.twinx()
-ax2.plot(alpha, CD, 'r-s', markersize=3, label="CD")
-ax2.set_ylabel("CD", color='r')
+    fig, ax1 = plt.subplots(figsize=(7, 4.5))
+    ax1.plot(polar["alpha_deg"], polar["cl"], "b-o", markersize=3, label="CL")
+    ax1.set_xlabel("Angle of attack, alpha (deg)")
+    ax1.set_ylabel("Lift coefficient, CL", color="b")
+    ax1.tick_params(axis="y", labelcolor="b")
+    ax1.grid(True, alpha=0.3)
 
-plt.title("airfoilhere - CL and CD vs Alpha (Re = 100,000)")
-fig.tight_layout()
-plt.savefig("/Users/kyle/Desktop/AeroEngineering_Material/Phase 3/filenameofsavedfile.png")
-plt.show()
+    ax2 = ax1.twinx()
+    ax2.plot(polar["alpha_deg"], polar["cd"], "r-s", markersize=3, label="CD")
+    ax2.set_ylabel("Drag coefficient, CD", color="r")
+    ax2.tick_params(axis="y", labelcolor="r")
+
+    fig.suptitle(title)
+    fig.tight_layout()
+    fig.savefig(output_path, dpi=300, bbox_inches="tight")
+    plt.close(fig)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        description="Plot CL and CD against angle of attack from one XFOIL polar file."
+    )
+    parser.add_argument("polar_file", type=Path, help="XFOIL polar text file.")
+    parser.add_argument(
+        "--output",
+        type=Path,
+        help="Output image path. Defaults to figures/<polar_stem>_cl_cd_vs_alpha.png.",
+    )
+    parser.add_argument("--title", help="Optional plot title.")
+    args = parser.parse_args()
+
+    output_path = args.output or default_output_path(args.polar_file)
+    plot_cl_cd_vs_alpha(args.polar_file, output_path, args.title)
+    print(f"Wrote {output_path}")
+
+
+if __name__ == "__main__":
+    main()
