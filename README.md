@@ -1,5 +1,8 @@
 # Low-Reynolds-Number Airfoil Study for Small UAVs
 
+Repository scope, evidence, and reuse boundaries are also available in the
+[NED3 resource manifest](.ned3/resource-manifest-v0.1.json).
+
 This repository supports a remote aerospace engineering research project on a focused question:
 
 > How do common low-Reynolds-number airfoils trade off lift, drag, stall behavior, and aerodynamic efficiency for small UAV operating regimes?
