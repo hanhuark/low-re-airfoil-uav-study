@@ -18,7 +18,7 @@ Angle of attack: -4° to 16° with step of 0.5°
 **Torsional Stiffness**: how resistant something is to twisting
 
 **Airflow Diagram**:
-<img width="4000" height="2250" alt="Airflow Diagram" src="https://github.com/user-attachments/assets/571675f3-c3b6-4582-ad90-4e874042eb86" />
+![Airflow Diagram](../figures/Airflow%20Diagram.png)
 
 
 **NACA2412**  [NACA2412_Re100k_sweep.txt](../results/phase3/NACA2412_Re100k_sweep.txt)
