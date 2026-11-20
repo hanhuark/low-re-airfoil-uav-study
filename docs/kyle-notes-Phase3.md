@@ -21,7 +21,7 @@ Angle of attack: -4° to 16° with step of 0.5°
 ![Airflow Diagram](../figures/Airflow%20Diagram.png)
 
 
-**NACA2412**  [NACA2412_Re100k_sweep.txt](../results/phase3/NACA2412_Re100k_sweep.txt)
+**NACA2412**  [NACA2412_Re100k_sweep.txt](../results/phase3/NACA2412_Re100k_sweep.txt) Note, XFOIL does not converge at alpha = 15°.
 
 ![NACA2412 post-stall behavior at Re = 100,000](../figures/NACA2412_Re100k_poststall.png)
 
