@@ -21,7 +21,11 @@ Angle of attack: -4° to 16° with step of 0.5°
 ![Airflow Diagram](../figures/Airflow%20Diagram.png)
 
 
-**NACA2412**  [NACA2412_Re100k_sweep.txt](../results/phase3/NACA2412_Re100k_sweep.txt) Note: Convergence at alpha = 15° is path dependent. Upwards sweep to alpha = 15° leads to no convergence but downward sweep to alpha = 15° leads to convergence where CL = 0.6439, CD = 0.16793, CDp = 0.16280, Cm = -0.0327, Top_Xtr = 0.1526, Bot_Xtr = 1.0000. However, this was not included into the raw XFOIL polar data for NACA2412 at Re = 100k.
+**NACA2412**  [NACA2412_Re100k_sweep.txt](../results/phase3/NACA2412_Re100k_sweep.txt) 
+
+Note: 
+
+      - Convergence at alpha = 15° is path dependent. Upwards sweep to alpha = 15° leads to no convergence but downward sweep to alpha = 15° leads to convergence where CL = 0.6439, CD = 0.16793, CDp = 0.16280, Cm = -0.0327, Top_Xtr = 0.1526, Bot_Xtr = 1.0000. However, this was not included into the raw XFOIL polar data for NACA2412 at Re = 100k.
 
 ![NACA2412 post-stall behavior at Re = 100,000](../figures/NACA2412_Re100k_poststall.png)
 
