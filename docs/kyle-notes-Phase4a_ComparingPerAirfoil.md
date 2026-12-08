@@ -87,3 +87,13 @@ Notes:
       - -3.5° converges from below/above ( CL = -0.1101; Cm = -0.0678; CD = 0.01804; CDp = 0.01070; Top Xtr = 0.9598; Bot Xtr = 0.0352 )
 
 ![SD7037 CL and CD vs alpha across Reynolds number](/figures/phase4/SD7037_Re_sweep.png)
+
+**Solver Limitations**
+Each airfoil with the exception of S1223 performs better at a higher Re with a typically increased CL and lower CD at each alpha. This is expected because at higher Re, inertial forces dominate and airflow stays attached longer leading to a higher stall angle and overall more lift. Frequency of laminar separation bubbles decreases in addition to drag decreasing. However S1223 appears to deviate from this trend because much of S1223's data is not reliable. There are a lot of non-converged points at Re = 50k and Re = 100k as noted above which most likely lead to a lot of jagged areas in the lift/drag curves. Additionally, XFOIL exhibits hysteresis which led to a possible different solution branch being used for S1223 Re = 50k curves after alpha = 5°. Theoretically, S1223 should also perform better at higher Re numbers with less drag and more lift at each alpha.
+
+**Method to use to observe non converged points behavior**
+1. Checked raw XFOIL polar file for non converged points that did not appear
+2. Approached the non converged angle from below using a previous angle who did converge
+3. Increased alpha in increments of 0.1° until non converged angle and recorded whether XFOIL converged onto a solution or still did not converge onto a solution.
+4. Approached the non converged angle from above using a succeeding angle who did converge
+5. Decreased alpha in increments of 0.1° until non converged angle and recorded whether XFOIL converged onto a solution or still did not converge onto a solution.
