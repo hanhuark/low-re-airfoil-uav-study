@@ -2,8 +2,6 @@ import os
 import matplotlib.pyplot as plt
 from airfoil_study.xfoil import parse_xfoil_polar
 
-os.makedirs("figures/phase4", exist_ok=True)
-
 Airfoils = ["E387", "NACA2412", "NACA4412", "SD7037", "S1223", "AG35"]
 
 for re in [50000, 100000, 200000, 500000]:
