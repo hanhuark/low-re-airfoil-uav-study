@@ -16,6 +16,6 @@ for re in [50000, 100000, 200000, 500000]:
     ax2.set_ylabel("CD (dashed)")
     ax1.set_title(f"Re = {re:,}")
     ax1.legend()
-    fig.savefig(f"figures/phase4/Re{re // 1000:03d}k_CL_CD_comparison.png", bbox_inches="tight")
+    fig.savefig(f"figures/phase4/phase4b/Re{re // 1000:03d}k_CL_CD_comparison.png", bbox_inches="tight")
     plt.close(fig)
     
