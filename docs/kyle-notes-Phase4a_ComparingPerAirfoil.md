@@ -18,7 +18,7 @@ Note:
     - *At Re = 50k* 
       - 12° converges only from below ( CL = 0.8969; Cm = -0.0491; CD = 0.13161; CDp = 0.12458; Top Xtr= 0.1595; Bot Xtr = 1.0000 )
 
-![AG35 CL and CD vs alpha across Reynolds number](/figures/phase4/phase4a/AG35_Re_sweep.png)
+![AG35 CL and CD vs alpha across Reynolds number](../figures/phase4/phase4a/AG35_Re_sweep.png)
 
 **E387**
 
@@ -33,7 +33,7 @@ Note:
       - -4° converges from above ( CL = -0.0482; Cm = -0.0793; CD = 0.00670; CDp = 0.00096; Top Xtr = 0.7458; Bot Xtr = 0.0185 )
       - 14.5° converges only from below ( CL = 1.1476; Cm = -0.0369; CD = 0.09205; CDp = 0.08907; Top Xtr = 0.0131; Bot Xtr = 1.0000 )
 
-![E387 CL and CD vs alpha across Reynolds number](/figures/phase4/phase4a/E387_Re_sweep.png)
+![E387 CL and CD vs alpha across Reynolds number](../figures/phase4/phase4a/E387_Re_sweep.png)
 
 **NACA2412**
 
@@ -46,7 +46,7 @@ Note:
     - *At Re = 200k*
       - -2.5° converges from above/below ( CL = -0.0609; Cm = -0.0556; CD = 0.01210; CDp = 0.00579; Top Xtr = 0.9336; Bot Xtr = 0.4628 )
 
-![NACA2412 CL and CD vs alpha across Reynolds number](/figures/phase4/phase4a/NACA2412_Re_sweep.png)
+![NACA2412 CL and CD vs alpha across Reynolds number](../figures/phase4/phase4a/NACA2412_Re_sweep.png)
 
 **NACA4412**
 
@@ -59,7 +59,7 @@ Notes:
     - *At Re = 200k*
       - 11° converges only from below ( CL = 1.3657; Cm = -0.0545; CD = 0.02976; CDp = 0.02180; Top Xtr = 0.0993; Bot Xtr = 1.0000 )
 
-![NACA4412 CL and CD vs alpha across Reynolds number](/figures/phase4/phase4a/NACA4412_Re_sweep.png)
+![NACA4412 CL and CD vs alpha across Reynolds number](../figures/phase4/phase4a/NACA4412_Re_sweep.png)
 
 **S1223**
 
@@ -74,7 +74,7 @@ Notes:
       - 12.5° converges only from above ( CL = 1.4966; Cm = -0.2006; CD = 0.14409; CDp = 0.13852; Top Xtr = 0.2941; Bot Xtr = 1.0000 )
       - 14.5° converges only from below ( CL = 1.5944; Cm = -0.1946; CD = 0.15006; CDp = 0.14491; Top Xtr = 0.2465; Bot Xtr = 1.0000 )
 
-![S1223 CL and CD vs alpha across Reynolds number](/figures/phase4/phase4a/S1223_Re_sweep.png)
+![S1223 CL and CD vs alpha across Reynolds number](../figures/phase4/phase4a/S1223_Re_sweep.png)
 
 **SD7037**
 
@@ -86,7 +86,7 @@ Notes:
     - *At Re = 200k*
       - -3.5° converges from below/above ( CL = -0.1101; Cm = -0.0678; CD = 0.01804; CDp = 0.01070; Top Xtr = 0.9598; Bot Xtr = 0.0352 )
 
-![SD7037 CL and CD vs alpha across Reynolds number](/figures/phase4/phase4a/SD7037_Re_sweep.png)
+![SD7037 CL and CD vs alpha across Reynolds number](../figures/phase4/phase4a/SD7037_Re_sweep.png)
 
 **Solver Limitations**
 Each airfoil with the exception of S1223 performs better at a higher Re with a typically increased CL and lower CD at each alpha. This is expected because at higher Re, inertial forces dominate and airflow stays attached longer leading to a higher stall angle and overall more lift. Frequency of laminar separation bubbles decreases in addition to drag decreasing. However S1223 appears to deviate from this trend because much of S1223's data is not reliable. There are a lot of non-converged points at Re = 50k and Re = 100k as noted above which most likely lead to a lot of jagged areas in the lift/drag curves. Additionally, XFOIL exhibits hysteresis which led to a possible different solution branch being used for S1223 Re = 50k curves after alpha = 5°. Theoretically, S1223 should also perform better at higher Re numbers with less drag and more lift at each alpha.
