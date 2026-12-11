@@ -41,7 +41,7 @@ def main() -> None:
         type=Path,
         default=sorted(Path("results/phase4").glob("*_Re*k_sweep.txt")),
     )
-    parser.add_argument("--output-dir", type=Path, default=Path("figures/phase4/phase4b"))
+    parser.add_argument("--output-dir", type=Path, default=Path("results/phase4"))
     args = parser.parse_args()
 
     table = build_metric_table(args.polar_files)
