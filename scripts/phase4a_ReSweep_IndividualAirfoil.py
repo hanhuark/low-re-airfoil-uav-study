@@ -16,4 +16,4 @@ for airfoil in Airfoils:
     ax2.set_ylabel("CD (dashed)")
     ax1.set_title(airfoil)
     ax1.legend()
-    fig.savefig(f"figures/phase4/{airfoil}_Re_sweep.png", bbox_inches="tight")
+    fig.savefig(f"figures/phase4/phase4a/{airfoil}_Re_sweep.png", bbox_inches="tight")
