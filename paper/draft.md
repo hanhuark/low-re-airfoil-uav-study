@@ -94,9 +94,19 @@ methods section.
 
 [S1223_(Re = 500000)](../results/phase4/S1223_Re500k_sweep.txt) Table 6.3
 
-[S1223_Re500k_upward_sweep_(-3.5°;-2°).txt](../results/phase4/S1223_Re500k_upward_sweep_(-3.5°;-2°).txt) Table 6.4
+[S1223_Re050k_upward_sweep_(-1°;0.5°).txt](../results/phase4/S1223_Re050k_upward_sweep_(-1°;0.5°).txt) Table 6.4
 
-[S1223_Re500k_downward_sweep_(-3.5°;-2°).txt](../results/phase4/S1223_Re500k_downward_sweep_(-3.5°;-2°).txt) Table 6.5
+[S1223_Re100k_upward_sweep_(-2°;-0.5°).txt](../results/phase4/S1223_Re100k_upward_sweep_(-2°;-0.5°).txt) Table 6.5
+
+[S1223_Re100k_downward_sweep_(-2°;-0.5°).txt](../results/phase4/S1223_Re100k_downward_sweep_(-2°;-0.5°).txt) Table 6.6
+
+[S1223_Re200k_upward_sweep_(-3°;-1.5°).txt](../results/phase4/S1223_Re200k_upward_sweep_(-3°;-1.5°).txt) Table 6.7
+
+[S1223_Re200k_downward_sweep_(-3°;-1.5°).txt](../results/phase4/S1223_Re200k_downward_sweep_(-3°;-1.5°).txt) Table 6.8
+
+[S1223_Re500k_upward_sweep_(-3.5°;-2°).txt](../results/phase4/S1223_Re500k_upward_sweep_(-3.5°;-2°).txt) Table 6.9
+
+[S1223_Re500k_downward_sweep_(-3.5°;-2°).txt](../results/phase4/S1223_Re500k_downward_sweep_(-3.5°;-2°).txt) Table 6.10
 
 **-----------------------------------------------------------------------------------------------------------------------------------------**
 
