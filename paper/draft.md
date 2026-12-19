@@ -241,61 +241,71 @@ Table 7.3 (Re = 500,000)
 
 **-----------------------------------------------------------------------------------------------------------------------------------------**
 
+This section describes how each airfoil’s max cl/cd changes as Re increases.
+
+At Re = 50,000, E387 had the highest max cl/cd of 38.2 (Table 7.0). SD7037 had the second highest max cl/cd of 34.5 (Table 7.0). From Re = 50,000 to Re = 200,000, NACA4412’s max cl/cd started increasing at a larger 
+percentage relative to AG35, E387, NACA2412, SD7037, and S1223. NACA4412’s max cl/cd was around 31.8 at Re = 50,000 (Table 7.0). From Re = 50,000 to Re = 100,000, its max cl/cd increased by 74% compared to the other five 
+airfoils’ (AG35, E387, NACA2412, SD7037, S1223) increase ranging from around 56% to 60% (Table 7.1). From Re = 100,000 to Re = 200,000, its max cl/cd increased by 41% compared to the other five airfoils’ (AG35, E387, 
+NACA2412, SD7037, S1223) increase ranging from around 34% to 38% (Table 7.2). This resulted in a total increase in max cl/cd of 146% for NACA4412 from Re = 50,000 to Re = 200,000 compared to the other five airfoils’ 
+(AG35, E387, NACA2412, SD7037, S1223) increase ranging from around 109% to 121% (Tables 7.0-7.2). From Re = 200,000 to Re = 500,000, excluding S1223, NACA4412 still remained as the airfoil whose max cl/cd increased the 
+most (increase of about 39%) compared to the other four airfoils’ (AG35, E387, NACA2412, SD7037) increase ranging from around 33% to 37% (Table 7.3).
+
+S1223 was excluded from the Re = 200,000 to Re = 500,000 comparison because at Re = 500,000, S1223 abruptly took the lead with the highest max cl/cd of 182.86 (Table 7.3) from E387 which previously held the highest max 
+cl/cd at Re = 50,000, 100,000, and 200,000 (Tables 7.0-7.3). S1223’s max cl/cd increased by 159% from Re = 200,000 to Re = 500,000, an outlier relative to the other five airfoils’ (AG35, E387, NACA2412, NACA4412, SD7037) 
+increase ranging from around 33% to 39% (Tables 7.2-7.3). At Re = 50,000, 100,000, and 200,000, S1223 consistently achieved a max cl/cd in the middle range and change in max cl/cd near the low end compared to the other 
+four airfoils (AG35, NACA2412, NACA4412, SD7037), so S1223's increase to first place in efficiency was unexpected (Tables 7.0-7.3). Due to S1223’s sudden increase in max cl/cd at Re = 500,000, from Re = 50,000 to Re = 
+500,000, S1223 had the greatest change in max cl/cd (increase of 440%) compared to the other five airfoils’ (AG35, E387, NACA2412, NACA4412, SD7037) increase of about 180% to 240% (Tables 7.0-7.3). Values at Re = 50,000 
+and values for S1223 should be treated with caution due to numerous non-converged angles and irregular curves (Figure 3.0). The sudden increase in max cl/cd for S1223 could be potentially caused by a different solution 
+branch being converged onto at around -2.5° as noted under Figure 3.3. 
+
+SD7037 maintained a mostly consistent ranking of second to fourth having a max cl/cd within about 14% of E387’s max cl/cd at every Re (Tables 7.0-7.3). AG35 also maintained a mostly consistent ranking of fifth or sixth in 
+max cl/cd despite having the lowest cd min at all Re (Tables 7.0-7.3). However, it is worth noting that at Re = 500,000, AG35 and SD7037 had essentially the same cd min (difference of 0.00008) (Table 7.3). From Re = 
+50,000 to Re = 500,000, NACA2412 had the lowest increase in max cl/cd of about 177% (Tables 7.0-7.3). NACA2412 also consistently interchangeably ranked fifth and sixth with AG35 in max cl/cd at Re = 100,000, 200,000, and 
+500,000 (Tables 7.1-7.3). At Re = 50,000, NACA4412 had the lowest max cl/cd although this was essentially the same as AG35’s max cl/cd (difference of 0.03) (Table 7.0).
 
 **Discussion**  Tradeoffs between lift, drag, stall behavior, and efficiency.
 
 When comparing how well each airfoil performed relative to itself at different Re, each airfoil with the exception of S1223 performed better at a higher Re with a typically increased cl and lower cd at each alpha (Figure 
-2.0 - 2.5). This is expected because at higher Re, inertial forces dominate and airflow stays attached longer leading to a higher angle of attack at maximum sampled cl and overall more lift which can be seen in Table 7.0 
-- 7.3. Frequency of laminar separation bubbles also ecreasesed in addition to drag decreasing (Table 1.0 - 6.3). However S1223 appears to deviate from this trend because much of S1223's data is not reliable (Figure 2.5).
+2.0 - 2.5). This is expected because at higher Re, inertial forces dominate and airflow stays attached longer leading to a higher angle of attack at maximum sampled cl and overall more lift which can be seen in Table 7.0 - 7.3. Frequency of laminar separation bubbles also ecreasesed in addition to drag decreasing (Table 1.0 - 6.3). However S1223 appears to deviate from this trend because much of S1223's data is not reliable (Figure 2.5).
 
-At Re = 100k, even though NACA2412's cd min of 0.01551 and stall angle of 12° sit in between other airfoil's cd min and stall angle, its max cl/cd and cl max are the lowest among NACA4412, E387, SD7037, and S1223. 
+At Re = 100,000, the six airfoils traded off lift and drag in many different ways. 
+
+Even though NACA2412's cd min of 0.01551 and stall angle of 12° sit in between other airfoil's cd min and stall angle, its max cl/cd and cl max are the lowest among NACA4412, E387, SD7037, and S1223. 
 NACA2412 has max cl/cd = 50.17 and cl max = 1.276, comparable to AG35's max cl/cd = 50.14 and cl max = 1.2383. As a result of NACA2412's low value of max cl/cd, NACA2412 is not the most efficient airfoil at Re = 100k 
-which makes sense because NACA2412 was not designed to operate in low Re regimes. NACA2412 while although not the most efficient airfoil at Re = 100k, could serve as a simple airfoil for starters that is also easy to 
-build. NACA2412 does not particularly excel at cl max, cd min, or max cl/cd at Re = 100k.
+which makes sense because NACA2412 was not designed to operate in low Re regimes. NACA2412 does not particularly excel at cl max, cd min, or max cl/cd at Re = 100k.
 
-Arguably for NACA4412, the benefits outweigh the costs and NACA4412 is, overall, more aerodynamically efficient than NACA2412. NACA4412 produces the second highest cl max (cl max = 1.449) while also having the highest 
-stall angle of 15° with the second highest max cl/cd (max cl/cd = 55.35) compared to the other airfoils. This comes at the expense of having the second highest cd min (cd min = 0.01746). The higher cd min could be caused by 
-NACA4412's high camber (4%) leading to a laminar separation bubble to form close to the leading edge, causing the flow to become predominantly turbulent. Even though NACA4412's high stall angle is traded off to peak 
-efficiency, NACA4412's high stall angle makes this a safer airfoil in the event of a wind gust or sudden changes in the angle of attack. Furthermore, its high cl max means that the minimum takeoff speed and minimum stall 
-speed are reduced. NACA4412 can be applicable for aircrafts that operate in small airports that don't have the longest runways and operations that require high lift/high angles of attack, and low speed maneuvers.
+Arguably for NACA4412, the benefits outweigh the costs and NACA4412 is, overall, more aerodynamically efficient than NACA2412 at Re = 100,000. NACA4412 produces the second highest cl max (cl max = 1.449) while also having 
+the highest stall angle of 15° with the second highest max cl/cd (max cl/cd = 55.35) compared to the other airfoils. This comes at the expense of having the second highest cd min (cd min = 0.01746). The higher cd min 
+could be caused by NACA4412's high camber (4%) leading to a laminar separation bubble to form close to the leading edge, causing the flow to become predominantly turbulent. Even though NACA4412's high stall angle is 
+traded off to peak efficiency, NACA4412's high stall angle makes this a safer airfoil in the event of a wind gust or sudden changes in the angle of attack. Furthermore, its high cl max means that the minimum takeoff speed 
+and minimum stall speed are reduced. NACA4412 can be applicable for aircrafts that operate in small airports that don't have the longest runways and operations that require high lift/high angles of attack, and low speed 
+maneuvers.
 
-E387 produces a mid range cl max (cl max = 1.312), has a stall angle of 11°, and also has the second lowest cd min (cd min = 0.01419). Notably, E387 has the highest max L/D (max L/D = 60.81), significantly higher than all 
-the other airfoil's max L/D. With E387 having the highest max L/D, this renders E387 as arguable the most aerodynamically efficient. The SD7037 has similar statistics with cl max = 1.308, cd min = 0.01463, max L/D = 
-55.12, and a stall angle of 12°. Both E387 and SD7037 have, among the airfoils studied, one of the highest max L/D and also lowest min cd, with the exception of NACA4412 having a similar max L/D (max L/D = 55.35) and AG35 
-having an even lower cd min (cd min = 0.01266), at the cost of having a relatively lower stall angle of 11° for E387 and 12° for SD7037. Their low cd min is caused by the design of the airfoil, which are designed to help 
-keep velocity constant throughout the majority of the airfoil. Keeping velocity constant helps minimize drag by minimizing pressure changes. E387 and SD7037 would be most useful for long-range cruise in drones and light 
-UAVs that want to specifically prioritize reducing fuel consumption due to their high max L/D combined with relatively low cd min. Since E387 has the highest max L/D, it is also able to glide the furthest from a given 
-height because glide distance is equal to the product of L/D and usable altitude. Even though NACA4412 does have a similar max L/D (max L/D = 55.35), its cd min (cd min = 0.01746) makes NACA4412 not the most suitable 
-airfoil for prioritizing fuel consumption. A downside is that since E387 and SD7037 have low stall angles, they are especially prone to sudden losses in lift if a wind gust caused the angle of attack to exceed 11°-12°.
+E387 produces a mid range cl max (cl max = 1.312), has a stall angle of 11°, and also has the second lowest cd min (cd min = 0.01419). Notably, E387 has the highest max cl/cd (max cl/cd = 60.81), significantly higher than 
+all the other airfoil's max cl/cd. With E387 having the highest max cl/cd, this renders E387 as arguable the most aerodynamically efficient. The SD7037 has similar statistics with cl max = 1.308, cd min = 0.01463, max 
+cl/cd = 55.12, and a stall angle of 12°. Both E387 and SD7037 have, among the airfoils studied, one of the highest max L/D and also lowest min cd, with the exception of NACA4412 having a similar max cl/cd (max cl/cd55.35) 
+and AG35 having an even lower cd min (cd min = 0.01266), at the cost of having a relatively lower stall angle of 11° for E387 and 12° for SD7037. Their low cd min is caused by the design of the airfoil, which are designed 
+to help keep velocity constant throughout the majority of the airfoil. Keeping velocity constant helps minimize drag by minimizing pressure changes. E387 and SD7037 would be most useful for long-range cruise in drones and 
+light UAVs that want to specifically prioritize reducing fuel consumption due to their high max L/D combined with relatively low cd min. Since E387 has the highest max L/D, it is also able to glide the furthest from a 
+given height because glide distance is equal to the product of L/D and usable altitude. Even though NACA4412 does have a similar max L/D (max L/D = 55.35), its cd min (cd min = 0.01746) makes NACA4412 not the most 
+suitable airfoil for prioritizing fuel consumption. A downside is that since E387 and SD7037 have low stall angles, they are especially prone to sudden losses in lift if a wind gust caused the angle of attack to exceed 
+11° - 12°.
 
-AG35 has the lowest cd min (cd min = 0.01266) but at the cost of having the lowest cl max (cl max = 1.238) and the lowest max L/D (max L/D = 50.14) similar to NACA2412. Even though AG35 has the lowest cd min, looking at 
-the max L/D will reveal that AG35 also has the lowest max L/D, showing that looking at max L/D is more important than just looking at cl max or cd min when evaluating the efficiency of an airfoil. Its stall angle of 11° 
-is similar to the stall angle of E387, NACA2412, S1223, and SD7037 where all their stall angles fall in the 10°-12° region. Since AG35 has the lowest max L/D, it is the least aerodynamically efficient and would not be 
-suitable for long time flights. Furthermore, AG35 having the lowest cd min and high stall speed due to low cl max heavily supports fast speedy flight. As a result, AG35 would be most suitable for fast, short flights where 
-time matters more than energy efficiency. 
+AG35 has the lowest cd min (cd min = 0.01266) but at the cost of having the lowest cl max (cl max = 1.238) and the lowest max cl/cd (max cl/cd = 50.14) similar to NACA2412. Even though AG35 has the lowest cd min, looking 
+at the max cl/cd will reveal that AG35 also has the lowest max cl/cd, showing that looking at max cl/cd is more important than just looking at cl max or cd min when evaluating the efficiency of an airfoil. Its stall angle 
+of 11° is similar to the stall angle of E387, NACA2412, S1223, and SD7037 where all their stall angles fall in the 10° - 12° region. Since AG35 has the lowest max cl/cd, it is the least aerodynamically efficient and would 
+not be suitable for long time flights. Furthermore, AG35 having the lowest cd min and high stall speed due to low cl max heavily supports fast speedy flight. As a result, AG35 would be most suitable for fast, short 
+flights where time matters more than energy efficiency. 
 
 S1223 has the highest cl max (cl max = 2.023) but also at the cost of having the highest cd min (cd min = 0.02239) with a max L/D = 52.97. Since S1223 has the highest cl max, S1223 will have the lowest stall speed out of 
 AG35, E387, NACA2412, NACA4412, and SD7037. As a result S1223 would be most optimal for very slow flights and also short takeoffs, similar to NACA4412, although S1223 will have a significantly lower stall speed. In 
 addition, S1223 will be able to carry heavier loads with its high cl max. However the costs also include a very abrupt stall as seen in the figure of cl and cd vs alpha for S1223. cl drops from 1.91 at 13° to 1.52 at 
-13.5° and cd almost doubles from 0.082 at 13° to 0.153 at 13.5°. Another cost is that while the high camber of S1223 generates lots of lift, it also creates a high pitching nose down moment. Its stall angle of 11.5° is 
-similar to the stall angle of AG35, NACA2412, E387, and SD7037.
+13.5° and cd almost doubles from 0.082 at 13° to 0.153 at 13.5°. Another cost is that while the high camber of S1223 generates high amounts of lift, it also creates a high pitching nose down moment. Its stall angle of 
+11.5° is similar to the stall angle of AG35, NACA2412, E387, and SD7037.
 
+NACA 4412's larger gains suggest that its performance depends more strongly on Reynolds number than the other sections, which may be related to [a hypothesis, with a citation]. The S1223 outlier at 500,000 may reflect a change in boundary-layer behavior, but it needs validation against upward and downward sweeps or experimental data before it can be treated as a finding.
 
-
-At Re = 50k, E387 performs the best within the stated conditions. E387 has the highest max L/D of 38.2. While although S1223 and NACA4412 both have a significantly higher max cl, they also have a higher min cd leading to 
-a lower value for max L/D. Furthermore, S1223 should be treated with caution due its numerous non converged points. SD7037 performs the second best with a max L/D of 34.5.
-
-At Re = 100k, E387 still performs the best within the stated conditions with the highest max L/D. However, NACA4412's max L/D changed by a considerable 74% from Re = 50k whereas all the other airfoils' max L/D increased 
-by about 56% - 60%.
-
-At Re = 200k, E387 still performs the best within the stated conditions with the highest max L/D. However, NACA4412 is especially fast in catching up. The max L/D for NACA4412 at Re = 200k increased by 41% from its max 
-L/D at Re = 100k (compared to other airfoil's increase of about 34% - 38%) and increased by 146% from its max L/D at Re = 50k (compared to other airfoil's increase ranging from 109% - 121%). This supports the idea that 
-NACA4412 is an especially sensitive to different Re environments.
-
-At Re = 500k, S1223 has a sudden boost and takes over with the highest max L/D of 182.86. At Re = 50k, 100k, 200k, S1223 has consistently achieved a max L/D similar to other airfoils so S1223's huge jump to being first in 
-efficiency is extremely surprising. Based on the data for lower Re, it can be inferred that S1223 performs better at higher Re numbers, potentially from Re > 500k. From Re = 50k to Re = 500k, S1223's max L/D increases by 
-440% compared to other airfoil's increase in max L/D ranging from 280% - 300%.
-
+This supports the idea that NACA4412 is an especially sensitive to different Re environments.
 **Limitations** XFOIL assumptions, convergence issues, and need for validation.
 
 There are a lot of non-converged points at Re = 50k and Re = 100k as noted above which most likely lead to a lot of jagged areas in the lift/drag curves. Additionally, XFOIL exhibits hysteresis which led to a possible 
