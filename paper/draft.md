@@ -1,4 +1,4 @@
-**Introduction** (Why low-Reynolds-number airfoils matter for small UAVs.
+**Introduction** 
 
 Small UAVs have become more and more prominent through their versatile applications ranging from surveying and research to agricultural monitoring. For these applications, majority of the UAVs have relatively small wings 
 and low airspeed. As a result these UAVs will operate in low Reynolds number regimes where viscous forces dominate. Large conventional airfoils used in commercial airliners will not be viable due to different operating 
@@ -9,7 +9,7 @@ This study compares six airfoils: four airfoils developed for low Reynolds numbe
 post stall behavior, and efficiency change with Reynolds number, 2) highlight potential applications of each airfoil, 3) document where the solver failed to converge and 4) determine the best performing airfoil at 
 each Reynolds number by maximum lift to drag ratio. The XFOIL simulations used PANE, viscous mode, iter = 500, and alpha = -4° to 16° with step of 0.5°.
 
-**Background** (cl, cd, Reynolds number, angle of attack, stall, and cl/cd)
+**Background** 
 
 In aerodynamics, the coefficient of lift (cl) is a number used to quantify how effective an airfoil is at producing lift. A higher cl represents more lift force that is being generated and vice versa. cl is dependent on 
 the lift force, air density, velocity, and the shape of the wing. The coefficient of drag (cd) is a number used to quantify how much drag an airfoil is capable of producing. cd is also dependent on the drag force, air 
@@ -18,7 +18,7 @@ density, velocity, and the shape of the airfoil. Reynolds number (Re) represents
 angle of attack is known as the stall angleand it depends on the airfoil, Re, and flow conditions. The lift to drag ratio (cl/cd) represents the ratio of lift to drag. cl/cd is an especially helpful aerodynamic 
 metric in order to determine the efficiency ofan airfoil. A cl/cd > 1 indicates that there is a higher lift force compared to drag force and vice versa. The higher the cl/cd, the more efficient an airfoil is.
 
-**Methods** (Airfoils studied, XFOIL setup, angle-of-attack range, Reynolds numbers)
+**Methods** 
 
 In this study, we examined AG35 (max thickness = 8.7%), E387 (max thickness = 9.1%), NACA2412 (max thickness = 12%), NACA4412 (max thickness = 12%), SD7037 (max thickness = 9.2%), and S1223 (max thickness = 12.1%). 
 
@@ -244,6 +244,14 @@ Downwards and upwards sweep to -2.5° both led to cl = 0.8447 and cd = 0.01599 (
 It appears that XFOIL converged onto a different solution branch separate from the upwards and downwards sweeping solution branch at angles less than -2.5° and then converged onto the upwards and downwards sweeping soluton for angles greater than -2.5° (Figure 3.3).
 
 Overall, at Re = 50,000, 100,000, 200,000, and 500,000, XFOIL seems to be continuously switching between the upwards sweeping solution branch and the downwards sweeping branch for S1223 causing sudden changes.
+
+**-----------------------------------------------------------------------------------------------------------------------------------------**
+
+*Drag polar comparison at Re = 100,000*
+
+![Drag polar comparison at Re = 100,000](../figures/drag_polars_overlay_Re100k.png)
+
+Figure 3.4
 
 **-----------------------------------------------------------------------------------------------------------------------------------------**
 
