@@ -111,7 +111,7 @@ methods section.
 **-----------------------------------------------------------------------------------------------------------------------------------------**
 
 
-*cl and cd vs alpha for AG35, E387, NACA2412, NACA4412, SD7037, and S1223 at Re = 100,000 (Figures 1.0 - 1.5)*
+*cl and cd vs alpha for AG35, E387, NACA2412, NACA4412, SD7037, and S1223 at Re = 100,000 (Figures 1.0-1.5)*
 
 ![NACA2412 post-stall behavior at Re = 100,000](../figures/NACA2412_Re100k_poststall.png) 
 Figure 1.0
@@ -163,7 +163,7 @@ exhibiting an exponential behavior where cd barely increases from -2° to 2.5° 
 
 **-----------------------------------------------------------------------------------------------------------------------------------------**
 
-*Next, Re comparison plots at each airfoil (Figures 2.0 - 2.5)*
+*Next, Re comparison plots at each airfoil (Figures 2.0-2.5)*
 
 ![AG35 cl and cd vs alpha across Reynolds number](../figures/phase4/phase4a/AG35_Re_sweep.png)
 Figure 2.0
@@ -195,7 +195,7 @@ Figure 2.5
 
 **-----------------------------------------------------------------------------------------------------------------------------------------**
 
-*Airfoil comparison plots at fixed Re* (Figure 3.0 - 3.3)* 
+*Airfoil comparison plots at fixed Re* (Figure 3.0-3.3)* 
 
 ![Varying Airfoils cl and cd vs alpha when Re = 50k](../figures/phase4/phase4b/Re050k_CL_CD_comparison.png)
 Figure 3.0
@@ -247,7 +247,7 @@ Overall, at Re = 50,000, 100,000, 200,000, and 500,000, XFOIL seems to be contin
 
 **-----------------------------------------------------------------------------------------------------------------------------------------**
 
-*Metric tables were generated (Tables 7.0 - 7.3)*
+*Metric tables were generated (Tables 7.0-7.3)*
 
 <img width="856" height="248" alt="metric_table_Re=50k" src="https://github.com/user-attachments/assets/38279463-df19-4f9b-bda0-de589874037f" />
 
