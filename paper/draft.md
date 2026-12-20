@@ -195,7 +195,7 @@ Figure 2.5
 
 **-----------------------------------------------------------------------------------------------------------------------------------------**
 
-*Airfoil comparison plots at fixed Re* (Figure 3.0-3.3)* 
+*Airfoil comparison plots at fixed Re (Figure 3.0-3.3)* 
 
 ![Varying Airfoils cl and cd vs alpha when Re = 50k](../figures/phase4/phase4b/Re050k_CL_CD_comparison.png)
 Figure 3.0
