@@ -200,31 +200,50 @@ Figure 2.5
 ![Varying Airfoils cl and cd vs alpha when Re = 50k](../figures/phase4/phase4b/Re050k_CL_CD_comparison.png)
 Figure 3.0
 
+From −0.5° to 0°, cl of S1223 increased from 0.6358 to 1.0931 while cd decreased from 0.5061 to 0.03351 (Table 6.0). Due to the large increase in cl, an upward polar sweep was simulated between -1° to 0.5° with increments of 0.05° to investigate further. A downwards polar sweep could not be simulated from -1° to 0.5° with increments of 0.05° due to four non-converged angles occurring in a row.
+
+Upwards sweep to -0.5° led to cl = 0.9804 and cd = 0.03461 (Table 6.4). The original cl and cd at -0.5° from the calculated polar for S1223 at Re  = 50,000 were 0.6358 and 0.05061 respectively which differ substantially from the value of cl obtained from the upwards sweep (Table 6.0).
+
+Upwards sweep to 0° led to the same cl and cd at 0° from the calculated polar for S1223 at Re  = 50,000 with cl = 1.0931 and cd =  0.03351 (Table 6.0, Table 6.4).
+From -1° to -0.5°, XFOIL seems to have converged onto a different solution branch but converged back to the upwards sweeping solution branch starting at 0° (Figure 3.0)
+
 **-----------------------------------------------------------------------------------------------------------------------------------------**
 
 ![Varying Airfoils cl and cd vs alpha when Re = 100k](../figures/phase4/phase4b/Re100k_CL_CD_comparison.png)
 Figure 3.1
+
+From −1.5° to -1°, cl of S1223 increased from 0.6331 to 1.0530 while cd decreased from 0.04298 to 0.02260 (Table 6.1). Due to the large increase in cl, an upward and downward polar sweep was simulated between -2° to -0.5° with increments of 0.05° to investigate further. 
+
+Upwards sweep to -1.5° led to cl = 0.6331 and cd =  0.04298 (Table 6.5). Downwards sweep to -1.5° led to cl = 0.9584 and cd =  0.02370 (Table 6.6). The original cl and cd at -1.5° from the calculated polar for S1223 at Re = 100,000 were 0.6331 and  0.04298 respectively which is the exact same as the values of cl and cd obtained from the upwards sweep but differs substantially from the value of cl obtained from the downwards sweep.
+
+Upwards/downwards sweep to -1° led to the same cl and cd at -1° from the calculated polar for S1223 at Re  = 100,000 with cl = 1.0530 and cd =  0.02260 (Table 6.1, Table 6.5, Table 6.6).
+For angles less than -1.5°, XFOIL could be using the upwards sweeping solution branch and for angles greater than -1°, XFOIL begins using the downwards sweeping solution branch helping explain the increase in cl from -1.5° to -1° (Figure 3.1).
 
 **-----------------------------------------------------------------------------------------------------------------------------------------**
 
 ![Varying Airfoils cl and cd vs alpha when Re = 200k](../figures/phase4/phase4b/Re200k_CL_CD_comparison.png)
 Figure 3.2
 
+From −2.5° to -2°, cl of S1223 increased from 0.4846 to 0.8942 while cd decreased from 0.04498 to 0.02083 (Table 6.2). Due to the large increase in cl, an upward and downward polar sweep was simulated between -3° to -1.5° with increments of 0.05° to investigate further. 
+
+Upwards sweep to -2.5° led to cl = 0.4846 and cd = 0.04498 (Table 6.7). Downwards sweep to -2.5° led to cl = 0.5026 and cd = 0.03259 (Table 6.8). The original cl and cd at -2.5° from the calculated polar for S1223 at Re  = 200,000 were 0.4846 and 0.04498 respectively which is the exact same as the values of cl and cd obtained from the upwards sweep and does not differ substantially from the value of cl obtained from the downwards sweep.
+
+Upwards sweep to -2° led to cl = 0.6264 and cd = 0.03666 (Table 6.7). Downwards sweep to -2° led to cl = 0.8942 and cd = 0.02083 (Table 6.8). The original cl and cd at -2° from the calculated polar for S1223 at Re  = 200,000 were 0.8942 and 0.02083 respectively which is the exact same as the values of cl and cd obtained from the downwards sweep but differs substantially from the value of cl obtained from the upwards sweep.
+Similarly, XFOIL seems to first converge onto the upwards sweeping branch for angles up until -2.5° and converges onto the downwards sweeping branch for angles greater than -2.5° (Figure 3.2).
+
 **-----------------------------------------------------------------------------------------------------------------------------------------**
 
 ![Varying Airfoils cl and cd vs alpha when Re = 500k](../figures/phase4/phase4b/Re500k_CL_CD_comparison.png)
 Figure 3.3
 
-From −3° and −2.5°, cl of S1223 jumps from 0.4096 to 0.8258 while CD drops from 0.03261 to 0.00848 (Table 6.3). Due to the large increase and decrease in cl and cd, upwards and downwards polar sweeps were simulated
-between -3.5° and -2° with increments of 0.05° to investigate further.
+From −3° to  −2.5°, cl of S1223 increased from 0.4096 to 0.8258 while cd decreased from 0.03261 to 0.00848 (Table 6.3). Due to the large increase and decrease in cl and cd, upwards and downwards polar sweeps were simulated between -3.5° to -2° with increments of 0.05° to investigate further.
 
-Upwards sweep to -3° led to cl = 0.7240 and cd = 0.01952 (Table 6.4). Downwards sweep to -3° led to cl = 0.7347 and cd = 0.01890 (Table 6.5). Upwards sweep and downwards sweep values of cl and cd differ although not 
-substantially. The original cl and cd at -3° are 0.4096 and 0.03261 (Table 6.3) respectively which do differ substantially from the values of cl and cd obtained from the upwards/downwards sweep.
+Upwards sweep to -3° led to cl = 0.7240 and cd = 0.01952 (Table 6.9). Downwards sweep to -3° led to cl = 0.7347 and cd = 0.01890 (Table 6.10). Upwards sweep and downwards sweep values of cl and cd differ although not substantially. The original cl and cd at -3° from the calculated polar for S1223 at Re = 500,000 were 0.4096 and 0.03261 respectively which do differ substantially from the value of cl obtained from the upwards/downwards sweep.
 
-Downwards and upwards sweep to -2.5° both led to cl = 0.8447 and cd = 0.01599 (Table 6.4, Table 6.5). The original cl and cd at -2.5° are 0.8258 and 0.00848 (Table 6.3). The cl does not differ substantially from the cl 
-obtained from the upwards and downwards sweep although the cd does differ substantially.
+Downwards and upwards sweep to -2.5° both led to cl = 0.8447 and cd = 0.01599 (Table 6.9, Table 6.10). The original cl and cd from the calculated polar for S1223 at Re = 500,000 at -2.5° were 0.8258 and 0.00848 respectively which do not differ substantially from the cl obtained from the upwards/downwards sweep.
+It appears that XFOIL converged onto a different solution branch separate from the upwards and downwards sweeping solution branch at angles less than -2.5° and then converged onto the upwards and downwards sweeping soluton for angles greater than -2.5° (Figure 3.3).
 
-It appears that XFOIL converged onto a different solution branch at around -2.5°.
+Overall, at Re = 50,000, 100,000, 200,000, and 500,000, XFOIL seems to be continuously switching between the upwards sweeping solution branch and the downwards sweeping branch for S1223 causing sudden changes.
 
 **-----------------------------------------------------------------------------------------------------------------------------------------**
 
