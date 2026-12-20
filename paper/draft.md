@@ -2,12 +2,12 @@
 
 Small UAVs have become more and more prominent through their versatile applications ranging from surveying and research to agricultural monitoring. For these applications, majority of the UAVs have relatively small wings 
 and low airspeed. As a result these UAVs will operate in low Reynolds number regimes where viscous forces dominate. Large conventional airfoils used in commercial airliners will not be viable due to different operating 
-Reynolds number. While low Re regimes usually produce laminar flow, the boundary layers are more prone to separation under the pressure gradient, leading to frequent laminar separation bubbles which will be seen in this 
-study. XFOIL will be used in order to simulate each of the airfoils at specific Re but the unpredictability of low Re airflow due increased flow sensitivity will lead to numerous angles that do not converge. 
+Reynolds number. While low Reynolds number regimes usually produce laminar flow, the boundary layers are more prone to separation under the pressure gradient, leading to frequent laminar separation bubbles which will be seen in this 
+study. XFOIL will be used in order to simulate each of the airfoils at specific Reynolds number but the unpredictability of low Reynolds number airflow due to increased flow sensitivity will lead to numerous angles that do not converge. 
 
-This study will compare six airfoils: four commonly found airfoils for low Re regimes (AG35, E387, SD7037, S1223) in addition to two baseline airfoils (NACA2412, NACA4412) using XFOIL 6.99 to 1) examine how lift, drag, 
+This study compares six airfoils: four airfoils developed for low Reynolds number regimes (AG35, E387, SD7037, S1223) in addition to two conventional reference airfoils (NACA2412, NACA4412) using XFOIL 6.99 to 1) examine how lift, drag, 
 post stall behavior, and efficiency change with Reynolds number, 2) highlight potential applications of each airfoil, 3) document where solver failed to converge and 4) determine the best overall performing airfoil at 
-each Reynolds number given (PANE, viscous mode, iter = 500, alpha = -4° to 16° with step of 0.5°).
+each Reynolds number by maximum lift to drag ratio given XFOIL conditions: PANE, viscous mode, iter = 500, alpha = -4° to 16° with step of 0.5°.
 
 **Background** (cl, cd, Reynolds number, angle of attack, stall, and cl/cd)
 
