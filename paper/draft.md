@@ -5,9 +5,9 @@ and low airspeed. As a result these UAVs will operate in low Reynolds number reg
 Reynolds number. While low Reynolds number regimes usually produce laminar flow, the boundary layers are more prone to separation under the pressure gradient, leading to frequent laminar separation bubbles which will be seen in this 
 study. XFOIL will be used in order to simulate each of the airfoils at specific Reynolds number but the unpredictability of low Reynolds number airflow due to increased flow sensitivity will lead to numerous angles that do not converge. 
 
-This study compares six airfoils: four airfoils developed for low Reynolds number regimes (AG35, E387, SD7037, S1223) in addition to two conventional reference airfoils (NACA2412, NACA4412) using XFOIL 6.99 to 1) examine how lift, drag, 
-post stall behavior, and efficiency change with Reynolds number, 2) highlight potential applications of each airfoil, 3) document where solver failed to converge and 4) determine the best overall performing airfoil at 
-each Reynolds number by maximum lift to drag ratio given XFOIL conditions: PANE, viscous mode, iter = 500, alpha = -4° to 16° with step of 0.5°.
+This study compares six airfoils: four airfoils developed for low Reynolds number regimes (AG35, E387, SD7037, S1223) and two conventional reference airfoils (NACA2412, NACA4412), using XFOIL 6.99 at Reynolds numbers of 50,000, 100,000, 200,000, and 500,000 to 1) examine how lift, drag, 
+post stall behavior, and efficiency change with Reynolds number, 2) highlight potential applications of each airfoil, 3) document where the solver failed to converge and 4) determine the best performing airfoil at 
+each Reynolds number by maximum lift to drag ratio. The XFOIL simulations used PANE, viscous mode, iter = 500, and alpha = -4° to 16° with step of 0.5°.
 
 **Background** (cl, cd, Reynolds number, angle of attack, stall, and cl/cd)
 
