@@ -300,6 +300,45 @@ max cl/cd despite having the lowest cd min at all Re (Tables 7.0-7.3). However, 
 50,000 to Re = 500,000, NACA2412 had the lowest increase in max cl/cd of about 177% (Tables 7.0-7.3). NACA2412 also consistently interchangeably ranked fifth and sixth with AG35 in max cl/cd at Re = 100,000, 200,000, and 
 500,000 (Tables 7.1-7.3). At Re = 50,000, NACA4412 had the lowest max cl/cd although this was essentially the same as AG35’s max cl/cd (difference of 0.03) (Table 7.0).
 
+*Non-converged angles*
+
+- *AG35 at Re = 50000* 
+  - 12° converges only from below ( CL = 0.8969; Cm = -0.0491; CD = 0.13161; CDp = 0.12458; Top Xtr= 0.1595; Bot Xtr = 1.0000 )
+- *E387 at Re = 50,000*
+  - 10° converges only from below ( CL = 1.2334; Cm = -0.0403; CD = 0.04924; CDp = 0.03916; Top Xtr = 0.0902; Bot Xtr = 1.0000 )
+  - 14° converges from above ( CL = 0.9488; Cm = -0.0878; CD = 0.18004; CDp = 0.17332; Top Xtr = 0.2224; Bot Xtr = 1.0000 )
+  - 14° converges from below ( CL = 0.8260; Cm = -0.0649; CD = 0.15928; CDp = 0.15327; Top Xtr = 0.1268; Bot Xtr = 1.0000 )
+- *E387 at Re = 500,000*
+  - -4° converges from below ( CL = -0.0471; Cm = -0.0839; CD = 0.02031; CDp = 0.01524; Top Xtr = 0.7545; Bot Xtr = 0.0392 )
+  - -4° converges from above ( CL = -0.0482; Cm = -0.0793; CD = 0.00670; CDp = 0.00096; Top Xtr = 0.7458; Bot Xtr = 0.0185 )
+  - 14.5° converges only from below ( CL = 1.1476; Cm = -0.0369; CD = 0.09205; CDp = 0.08907; Top Xtr = 0.0131; Bot Xtr = 1.0000 )
+- *NACA2412 at Re = 5,0000*
+  - 12.5° converges only from above ( CL = 0.7415; Cm = -0.0551; CD = 0.15169; CDp = 0.14376; Top Xtr = 0.3131; Bot Xtr = 1.000 )
+- *NACA2412 at Re = 100,000*
+  - 15° converges only from above ( CL = 0.6439; Cm = -0.0327; CD = 0.16793; CDp = 0.16280; Top_Xtr = 0.1526; Bot_Xtr = 1.0000 )
+- *NACA2412 at Re = 200,0000*
+  - -2.5° converges from above/below ( CL = -0.0609; Cm = -0.0556; CD = 0.01210; CDp = 0.00579; Top Xtr = 0.9336; Bot Xtr = 0.4628 )
+- *NACA4412 at Re = 50,000*
+  - 11.5° converges only from below ( CL = 1.3550; Cm = -0.0442; CD = 0.04837; CDp = 0.03909; Top Xtr = 0.2135; Bot Xtr = 1.0000 )
+  - 15° doesn’t converge from top or bottom
+  - 15.5°  converges only from above ( CL = 0.6802; Cm = -0.0656; CD = 0.17902; CDp = 0.17183; Top Xtr = 0.2945; Bot Xtr = 1.0000 )
+- *NACA4412 at Re = 200,000*
+  - 11° converges only from below ( CL = 1.3657; Cm = -0.0545; CD = 0.02976; CDp = 0.02180; Top Xtr = 0.0993; Bot Xtr = 1.0000 )
+- *S1223 at Re = 50,000*
+  - 5° converges only from above ( CL = 0.8919; Cm = -0.2331; CD = 0.12569; CDp = 0.11922; Top Xtr = 0.7594; Bot Xtr = 0.7244 )
+  - 11.5° from below/above ( CL = 1.2257; Cm = -0.2370; CD = 0.19334; CDp = 0.18576; Top Xtr = 0.4738; Bot Xtr = 1.0000 )
+  - 16° from below/above ( CL = 1.3706; Cm = -0.2553; CD = 0.24659; CDp = 0.23972; Top Xtr = 0.3419; Bot Xtr = 1.0000 )
+- *S1223 at Re = 100,000*
+  - 12° converges only from below ( CL = 1.4851; Cm = -0.2012; CD = 0.13999; CDp = 0.13431; Top Xtr = 0.3098; Bot Xtr = 1.0000 )
+  - 12.5° converges only from above ( CL = 1.4966; Cm = -0.2006; CD = 0.14409; CDp = 0.13852; Top Xtr = 0.2941; Bot Xtr = 1.0000 )
+  - 14.5° converges only from below ( CL = 1.5944; Cm = -0.1946; CD = 0.15006; CDp = 0.14491; Top Xtr = 0.2465; Bot Xtr = 1.0000 )
+- *SD7037 at Re = 50,000*
+  - 13° converges only from above ( CL = 0.8768; Cm = -0.0842; CD = 0.16351; CDp = 0.15622; Top Xtr= 0.8768; Bot Xtr = 1.0000 )
+  - 13.5° converges only from above ( CL = 0.8742; Cm = -0.0869; CD = 0.16979; CDp = 0.16254; Top Xtr = 0.2952; Bot Xtr = 1.0000 )
+- *SD7037 at Re = 200,0000*
+  - -3.5° converges from below/above ( CL = -0.1101; Cm = -0.0678; CD = 0.01804; CDp = 0.01070; Top Xtr = 0.9598; Bot Xtr = 0.0352 )
+
+
 **Discussion**  Tradeoffs between lift, drag, stall behavior, and efficiency.
 
 When comparing how well each airfoil performed relative to itself at different Re, each airfoil with the exception of S1223 performed better at a higher Re with a typically increased cl and lower cd at each alpha (Figure 
@@ -343,6 +382,7 @@ addition, S1223 will be able to carry heavier loads with its high cl max. Howeve
 NACA 4412's larger gains suggest that its performance depends more strongly on Reynolds number than the other sections, which may be related to [a hypothesis, with a citation]. The S1223 outlier at 500,000 may reflect a change in boundary-layer behavior, but it needs validation against upward and downward sweeps or experimental data before it can be treated as a finding.
 
 This supports the idea that NACA4412 is an especially sensitive to different Re environments.
+
 **Limitations** XFOIL assumptions, convergence issues, and need for validation.
 
 There are a lot of non-converged points at Re = 50k and Re = 100k as noted above which most likely lead to a lot of jagged areas in the lift/drag curves. Additionally, XFOIL exhibits hysteresis which led to a possible 
